@@ -6,8 +6,8 @@
 }
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #1a1a2e;
-    color: #e0e0e0;
+    background-color: #3b4f85;
+    color: #f2f5ff;
     min-height: 100vh;
     padding: 20px;
 }
@@ -25,10 +25,10 @@ h1 {
     margin-bottom: 8px;
 }
 .accent {
-    color: #4fc3f7;
+    color: #8fdcff;
 }
 .sous-titre {
-    color: #888;
+    color: #d3dbf3;
     font-size: 1rem;
 }
 
@@ -44,7 +44,7 @@ h1 {
 .tier-row {
     display: flex;
     min-height: 80px;
-    background-color: #16213e;
+    background-color: #51659e;
     border-radius: 4px;
     overflow: hidden;
 }
@@ -78,7 +78,7 @@ h1 {
     position: relative;
 }
 .tier-zone.drag-over {
-    background-color: rgba(79, 195, 247, 0.15);
+    background-color: rgba(143, 220, 255, 0.15);
 }
 .tier-row:hover .tier-zone {
     background-color: rgba(255, 255, 255, 0.02);
@@ -98,7 +98,7 @@ h1 {
 }
 .tier-item:hover {
     transform: scale(1.1);
-    border-color: #4fc3f7;
+    border-color: #8fdcff;
 }
 .tier-item.dragging {
     opacity: 0.4;
@@ -109,13 +109,13 @@ h1 {
 #pool {
     max-width: 900px;
     margin: 0 auto 20px;
-    background-color: #16213e;
+    background-color: #51659e;
     border-radius: 8px;
     padding: 20px;
 }
 #pool h2 {
     font-size: 1rem;
-    color: #888;
+    color: #d3dbf3;
     margin-bottom: 12px;
     font-weight: 500;
 }
@@ -125,13 +125,13 @@ h1 {
     gap: 8px;
     min-height: 80px;
     padding: 10px;
-    border: 2px dashed #2a2a4a;
+    border: 2px dashed #8396c9;
     border-radius: 6px;
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 #pool-images.drag-over {
-    background-color: rgba(79, 195, 247, 0.1);
-    border-color: #4fc3f7;
+    background-color: rgba(143, 220, 255, 0.1);
+    border-color: #8fdcff;
 }
 
 /* BOUTONS */
@@ -157,18 +157,18 @@ h1 {
     transform: translateY(0);
 }
 .btn-upload {
-    background-color: #4fc3f7;
-    color: #1a1a2e;
+    background-color: #8fdcff;
+    color: #1f2d57;
     display: inline-flex;
     align-items: center;
 }
 .btn-upload:hover {
-    background-color: #81d4fa;
+    background-color: #b9e8ff;
 }
 .btn-reset {
     background-color: transparent;
-    color: #e0e0e0;
-    border: 1px solid #2a2a4a;
+    color: #f2f5ff;
+    border: 1px solid #8396c9;
 }
 .btn-reset:hover {
     border-color: #ff5252;
@@ -179,14 +179,14 @@ h1 {
 /* INDICATIONS ZONES VIDES */
 .tier-zone:empty::before {
     content: "Glisse des images ici";
-    color: #333;
+    color: #c3cdea;
     font-size: 0.8rem;
     font-style: italic;
     padding-left: 10px;
 }
 #pool-images:empty::before {
     content: "Toutes les images sont classees !";
-    color: #333;
+    color: #c3cdea;
     font-size: 0.85rem;
     font-style: italic;
     display: flex;
@@ -204,7 +204,7 @@ h1 {
     top: 50%;
     transform: translateY(-50%);
     font-size: 11px;
-    color: #444;
+    color: #d3dbf3;
     pointer-events: none;
 }
 .tier-zone[data-count="0"]::after {
@@ -220,8 +220,8 @@ h1 {
     animation: popIn 0.2s ease;
 }
 ::selection {
-    background-color: #4fc3f7;
-    color: #1a1a2e;
+    background-color: #8fdcff;
+    color: #1f2d57;
 }
 
 /* RESPONSIVE */
